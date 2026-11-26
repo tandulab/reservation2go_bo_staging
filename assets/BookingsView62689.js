@@ -1,0 +1,5 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="26b52288-2a2b-5b55-bbd0-e6fef66fadcf")}catch(e){}}();
+import{_ as i}from"./BookingsTable.vue_vue_type_script_setup_true_lang62689.js";import{d as l,h as p,g as t,k as m,q as c,f as _,b as a,t as n,r as f}from"./index62689.js";import"./BookingPaymentStatus62689.js";import"./LazyDataTable.vue_vue_type_script_setup_true_lang62689.js";import"./date62689.js";const d={class:"flex flex-row flex-wrap gap-2 justify-between"},C=l({__name:"BookingsView",setup(u){const e=f(0);return(g,o)=>{const s=m("Card");return c(),p(s,{class:"main-margin"},{title:t(()=>[a("div",d,[a("h2",null,n(e.value)+" "+n(e.value===1?"Prenotazione":"Prenotazioni"),1)])]),content:t(()=>[_(i,{"onUpdate:total":o[0]||(o[0]=r=>e.value=r)})]),_:1})}}});export{C as default};
+
+//# debugId=26b52288-2a2b-5b55-bbd0-e6fef66fadcf
